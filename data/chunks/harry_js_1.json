@@ -1,0 +1,1762 @@
+{
+    "text": " Javascriptic was made in 1995 by Justin Timingh's friend, who was a brand and I.K. At that time, he wanted to go to Mocha's name and he was given the word's most popular programming language. Every browser has a JavaScript engine, which is responsible for running JavaScript in that browser. Javascript is one of the key technologies of the World Wide Web. Before the JavaScript was static, but as JavaScript introduced, any website has a client's name and you can interact with the websites. Over 97% of the websites use JavaScript on the client's side. Before the JavaScript was static, the websites used to use it. And the brand and I used to understand the language well. That JavaScript, like language, has to be introduced in the browser. So, they started working with the JavaScript with the network. In 1995, Microsoft took the network and used the browser's use. The network used the Navigator and Microsoft used the Internet Explorer. It's different that the Internet Explorer has become a big step forward. The allegations are that Microsoft has engineered the network and started working on the standard of JavaScript. In 1997, ECMA's first version was released. ECMA is an academic standard that ensures that all the behavior of JavaScript is being predictable in all the times. In this way, the same JavaScript code will be used in different browsers in various different behaviors. The extension of JavaScript is not just from dot.js, it is also from dot.mjsp and dot.cjsp. Do the JavaScript's power switching guru's name was and because of the könnte running script, JavaScript was given the name. It was the millions of Palestinian Kings MAYOR's support for JavaScript program with great internet access. To mark a JavaScript network, JavaScript tookhehe name over to the context. Petersburg had a very trending programming language on that time, So, Brandenite was like a marketing ploy of the net-scape. The popular programming language was called Javascript. But finally, Javascript was created. And yes, this is also confused by programmers. Javascript is absolutely different programming languages. So, there is a very strange thing in the name of Rindal. In C++, Krom's V8 engine, which was added to Javascript, Javascript was not only in client-side and browser, but also in the outside. So, the node JS was not created. And the node JS was created in a very popular run time. And in many other run times, Javascript was also out of browser. So, Javascript was used in the outside and outside. And in 2018, node JS was used in millions of developers. But the node JS was used in the first batch of packages in the world. Javascript has introduced a new version of Javascript in 2015. Because it was a major change. It was used as ES6. And it was introduced in very major syntactical changes. And some of them had ES6 modules, iterators, 4 of loops, python style generators, little const keywords, promises, template literals. So, Javascript is now used in history. And Javascript's syntax is a little more interesting. In browsers, Javascript is used to lock the console. In this console, Javascript errors warnings and custom messages are spread. You can use the console to print something in the console. Comments are also used in Javascript. The Javascript does not pass the password. And the valid code of Javascript does not pass. Javascript has a single line command to write a syntax. And multi-line commands to write a syntax. You can declare variables where, let and const keyword. If you use the word where keyword, then you can declare variables. You can change variables. If you use the word let, then you can't declare variables. But you can update the variables. But if you use const, then you can't update the variables. And you can't declare them. Another difference between let and where, where the initialized variable's initial value is undefined. But the initialized variable's value is undefined. You can use the Javascript in the arithmetic operators. Javascript has two types of data types. Primitive values and objects. Primitive values are immutable data. The lowest level of this language. Javascript has seven primitive data types. Which you can use on the screen. You can create objects in Javascript. You can write key value pairs. And in the object, the syntax of the keys is used from this block. You can change an object. Use some syntax of this block. And you can print an object. Use some syntax of this block. You can create nested objects. You can use some syntax of this block. You can use Javascript in the event of infalls. You can put it in the event of infalls. The tree falls. If the tree falls, the code will be executed. If the code is false, the code will be executed. The syntax of infalls is used from this block. And you can write it in the event of infalls. Javascript has a switch case statements. Which are used in the event of a variable's value. You can write it in the event of a variable's value. You can create a switch case syntax in Javascript. There are many types of loops in Javascript. For each loop, for off loop, for two while loops. For loop syntax, there are some types of loops. For each loop syntax, there are some types of loops. And for off loop syntax, there are some types of Javascript. You can create some types of loops in Javascript. And for two while loops, you can write something in Javascript. You can use some type of function in Javascript to separate logic. You can use some type of function in Javascript. You can call these functions in Javascript. This is a concept of Javascript. You can write something in Javascript. This is a very convenient syntax function. And with this, there are some differences in Javascript. But there are events that you can listen to. Like if a user clicks on an element or a user defined by a custom event. You can write something in Javascript. You can see in this code that you will click on the button. So you will print it on the console. Happy birthday. You can create a syntax in Javascript. These are the important methods of these strings. And these are the uses of these tools on the screen. You can use Javascript using template literals. You can embed the variables in the string. You can see the syntax of template literals from this tool. You can print the variable directly in the string. Javascript has some methods of numbers in the script. Which you can use in the screen. You can use any collection of elements to make these things. Which you can use in the script. You can use any important methods in the screen. You can use a date object in Javascript. Which you can help in representing the date. You can use some date object like this. You can use Javascript type of operator. You can find out that any variable type is available. The syntax of type of operator is from this tool. Javascript has a hosting concept. Which makes the interpreter variables, classes and functions move at the top of the code. This is used before the interpreter code execution. Javascript has a object-oriented programming language. You can create classes in Javascript. You can invoke any constructors. You can use Javascript in inheritance. Javascript has a disk. Which is used to reference the current object. If you write something in the class, you are talking about the object. Which is now created. This is the syntax of Javascript. You have learnt a lot from today's video about Javascript. I have made many courses in Javascript. I will give you a Javascript cheat sheet in the description. Thank you so much for watching this video. I will see you next time. Bye.",
+    "chunks": [
+        {
+            "chunk_id": 0,
+            "start": 0.0,
+            "end": 6.48,
+            "text": " Javascriptic was made in 1995 by Justin Timingh's friend, who was a brand and I.K.",
+            "clean_text": "Javascriptic was created in 1995 by Justin Timmingh's friend who was a brand and I.K.",
+            "summary": "A programming language was created by Justin Timmingh's friend",
+            "keywords": []
+        },
+        {
+            "chunk_id": 1,
+            "start": 6.48,
+            "end": 13.06,
+            "text": " At that time, he wanted to go to Mocha's name and he was given the word's most popular programming language.",
+            "clean_text": "he wanted to go to Mocha's name and he was given the word's most popular programming language",
+            "summary": "He was given Mocha's most popular programming language",
+            "keywords": []
+        },
+        {
+            "chunk_id": 2,
+            "start": 13.06,
+            "end": 19.38,
+            "text": " Every browser has a JavaScript engine, which is responsible for running JavaScript in that browser.",
+            "clean_text": "Every browser has a JavaScript engine which is responsible for running JavaScript in that browser.",
+            "summary": "JavaScript engines are used in every browser",
+            "keywords": []
+        },
+        {
+            "chunk_id": 3,
+            "start": 19.38,
+            "end": 23.740000000000002,
+            "text": " Javascript is one of the key technologies of the World Wide Web.",
+            "clean_text": "Javascript is one of the key technologies of the World Wide Web.",
+            "summary": "Javascript is a key technology of the World Wide Web",
+            "keywords": []
+        },
+        {
+            "chunk_id": 4,
+            "start": 23.74,
+            "end": 28.939999999999998,
+            "text": " Before the JavaScript was static, but as JavaScript introduced,",
+            "clean_text": "before the JavaScript was static but as JavaScript introduced",
+            "summary": "",
+            "keywords": []
+        },
+        {
+            "chunk_id": 5,
+            "start": 28.939999999999998,
+            "end": 35.64,
+            "text": " any website has a client's name and you can interact with the websites.",
+            "clean_text": "any website has a client's name and you can interact with the websites.",
+            "summary": "Websites have client names that can be interacted with.",
+            "keywords": [
+                "client",
+                "name",
+                "website",
+                "interact"
+            ]
+        },
+        {
+            "chunk_id": 6,
+            "start": 35.64,
+            "end": 40.0,
+            "text": " Over 97% of the websites use JavaScript on the client's side.",
+            "clean_text": "over 97% of the websites use javascript on the client",
+            "summary": "Many websites use JavaScript",
+            "keywords": [
+                "websites",
+                "JavaScript",
+                "client",
+                "side"
+            ]
+        },
+        {
+            "chunk_id": 7,
+            "start": 40.0,
+            "end": 43.34,
+            "text": " Before the JavaScript was static, the websites used to use it.",
+            "clean_text": "Before the JavaScript was static, the websites used to use it.",
+            "summary": "Websites used to use static JavaScript before its adoption.",
+            "keywords": [
+                "JavaScript",
+                "websites",
+                "static"
+            ]
+        },
+        {
+            "chunk_id": 8,
+            "start": 43.34,
+            "end": 46.4,
+            "text": " And the brand and I used to understand the language well.",
+            "clean_text": "And the brand and I used to understand the language well.",
+            "summary": "The speaker used to understand a language well",
+            "keywords": []
+        },
+        {
+            "chunk_id": 9,
+            "start": 46.4,
+            "end": 52.08,
+            "text": " That JavaScript, like language, has to be introduced in the browser.",
+            "clean_text": "JavaScript needs to be introduced in the browser",
+            "summary": "JavaScript must be introduced in the browser",
+            "keywords": [
+                "JavaScript",
+                "browser",
+                "introduced"
+            ]
+        },
+        {
+            "chunk_id": 10,
+            "start": 52.08,
+            "end": 56.32,
+            "text": " So, they started working with the JavaScript with the network.",
+            "clean_text": "They started working with JavaScript and the network.",
+            "summary": "They began using JavaScript with a network.",
+            "keywords": [
+                "JavaScript",
+                "network"
+            ]
+        },
+        {
+            "chunk_id": 11,
+            "start": 56.32,
+            "end": 60.6,
+            "text": " In 1995, Microsoft took the network and used the browser's use.",
+            "clean_text": "Microsoft took the network in 1995.",
+            "summary": "Microsoft took control of the internet in 1995.",
+            "keywords": [
+                "Microsoft",
+                "network",
+                "internet"
+            ]
+        },
+        {
+            "chunk_id": 12,
+            "start": 60.6,
+            "end": 66.56,
+            "text": " The network used the Navigator and Microsoft used the Internet Explorer.",
+            "clean_text": "The network used the Navigator and Microsoft used the Internet Explorer",
+            "summary": "Microsoft uses Internet Explorer",
+            "keywords": []
+        },
+        {
+            "chunk_id": 13,
+            "start": 66.56,
+            "end": 72.12,
+            "text": " It's different that the Internet Explorer has become a big step forward.",
+            "clean_text": "Internet Explorer is a big step forward",
+            "summary": "Internet Explorer is a significant advancement",
+            "keywords": []
+        },
+        {
+            "chunk_id": 14,
+            "start": 72.2,
+            "end": 78.64,
+            "text": " The allegations are that Microsoft has engineered the network and started working on the standard of JavaScript.",
+            "clean_text": "Microsoft engineered network started working JavaScript standard",
+            "summary": "Microsoft is developing a new standard for JavaScript",
+            "keywords": [
+                "Microsoft",
+                "JavaScript",
+                "standard"
+            ]
+        },
+        {
+            "chunk_id": 15,
+            "start": 78.64,
+            "end": 83.08000000000001,
+            "text": " In 1997, ECMA's first version was released.",
+            "clean_text": "ECMA released its first version in 1997",
+            "summary": "ECMA first version released in 1997",
+            "keywords": []
+        },
+        {
+            "chunk_id": 16,
+            "start": 83.08000000000001,
+            "end": 90.4,
+            "text": " ECMA is an academic standard that ensures that all the behavior of JavaScript is being predictable in all the times.",
+            "clean_text": "ECMA is an academic standard that ensures predictable JavaScript behavior",
+            "summary": "This is a summary sentence.",
+            "keywords": [
+                "ECMA",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 17,
+            "start": 90.4,
+            "end": 96.2,
+            "text": " In this way, the same JavaScript code will be used in different browsers in various different behaviors.",
+            "clean_text": "The same JavaScript code will be used in different browsers with varying behaviors.",
+            "summary": "JavaScript code varies in browser behavior",
+            "keywords": [
+                "JavaScript",
+                "browser",
+                "behavior"
+            ]
+        },
+        {
+            "chunk_id": 18,
+            "start": 96.2,
+            "end": 101.92,
+            "text": " The extension of JavaScript is not just from dot.js, it is also from dot.mjsp and dot.cjsp.",
+            "clean_text": "The extension of JavaScript is not just from .js but also from .mjsp and .csp",
+            "summary": "JavaScript has multiple file extensions",
+            "keywords": [
+                "JavaScript",
+                ".js",
+                ".mjsp",
+                ".csp"
+            ]
+        },
+        {
+            "chunk_id": 19,
+            "start": 101.96000000000001,
+            "end": 107.84,
+            "text": " Do the JavaScript's power switching guru's name was and because of the könnte running script, JavaScript was given the name.",
+            "clean_text": "the JavaScript's power switching guru's name was and because of the script, JavaScript was given the name",
+            "summary": "JavaScript got its name from a power-switching guru",
+            "keywords": [
+                "JavaScript",
+                "power switching",
+                "guru"
+            ]
+        },
+        {
+            "chunk_id": 20,
+            "start": 107.84,
+            "end": 111.78,
+            "text": " It was the millions of Palestinian Kings MAYOR's support for JavaScript program with great internet access.",
+            "clean_text": "Palestinian kings supported a JavaScript program with great internet access.",
+            "summary": "They showed great interest in JavaScript.",
+            "keywords": [
+                "JavaScript",
+                "Palestinian",
+                "kings",
+                "program",
+                "internet"
+            ]
+        },
+        {
+            "chunk_id": 21,
+            "start": 111.78,
+            "end": 116.86,
+            "text": " To mark a JavaScript network, JavaScript tookhehe name over to the context.",
+            "clean_text": "JavaScript took the name over to the context",
+            "summary": "JavaScript took the name for its context",
+            "keywords": []
+        },
+        {
+            "chunk_id": 22,
+            "start": 116.86,
+            "end": 119.3,
+            "text": " Petersburg had a very trending programming language on that time,",
+            "clean_text": "Petersburg had a very trending programming language on that time",
+            "summary": "Petersburg was known for a popular programming language in the past",
+            "keywords": [
+                "Petersburg",
+                "programming language"
+            ]
+        },
+        {
+            "chunk_id": 23,
+            "start": 119.3,
+            "end": 124.3,
+            "text": " So, Brandenite was like a marketing ploy of the net-scape.",
+            "clean_text": "Brandenite was like a marketing ploy of the net-scape",
+            "summary": "Brandenite was seen as a marketing tactic by Netscape.",
+            "keywords": [
+                "Brandenite",
+                "Netscape",
+                "marketing",
+                "tactic"
+            ]
+        },
+        {
+            "chunk_id": 24,
+            "start": 124.3,
+            "end": 128.3,
+            "text": " The popular programming language was called Javascript.",
+            "clean_text": "the popular programming language was called javascript",
+            "summary": "JavaScript is a popular programming language",
+            "keywords": [
+                "javascript",
+                "programming language"
+            ]
+        },
+        {
+            "chunk_id": 25,
+            "start": 128.3,
+            "end": 130.3,
+            "text": " But finally, Javascript was created.",
+            "clean_text": "Javascript was created",
+            "summary": "Javascript was created",
+            "keywords": []
+        },
+        {
+            "chunk_id": 26,
+            "start": 130.3,
+            "end": 133.3,
+            "text": " And yes, this is also confused by programmers.",
+            "clean_text": "And yes, this is also confused by programmers.",
+            "summary": "The issue is caused by programmers.",
+            "keywords": [
+                "confused",
+                "programmers"
+            ]
+        },
+        {
+            "chunk_id": 27,
+            "start": 133.3,
+            "end": 137.3,
+            "text": " Javascript is absolutely different programming languages.",
+            "clean_text": "Javascript is a different programming language",
+            "summary": "Javascript is a unique programming language",
+            "keywords": [
+                "Javascript",
+                "programming language"
+            ]
+        },
+        {
+            "chunk_id": 28,
+            "start": 137.3,
+            "end": 140.3,
+            "text": " So, there is a very strange thing in the name of Rindal.",
+            "clean_text": "a very strange thing",
+            "summary": "There is a strange thing",
+            "keywords": [
+                "Rindal",
+                "strange",
+                "thing"
+            ]
+        },
+        {
+            "chunk_id": 29,
+            "start": 140.3,
+            "end": 145.3,
+            "text": " In C++, Krom's V8 engine, which was added to Javascript,",
+            "clean_text": "In C++ Krom's V8 engine was added to JavaScript",
+            "summary": "Krom's V8 engine was added to JavaScript in C++",
+            "keywords": []
+        },
+        {
+            "chunk_id": 30,
+            "start": 146.3,
+            "end": 149.3,
+            "text": " Javascript was not only in client-side and browser,",
+            "clean_text": "Javascript was not only in client-side and browser",
+            "summary": "Used for client-side execution on web browsers",
+            "keywords": [
+                "javascript",
+                "client-side",
+                "browser"
+            ]
+        },
+        {
+            "chunk_id": 31,
+            "start": 149.3,
+            "end": 151.3,
+            "text": " but also in the outside.",
+            "clean_text": "but also in the outside",
+            "summary": "The product has an additional feature.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 32,
+            "start": 151.3,
+            "end": 154.3,
+            "text": " So, the node JS was not created.",
+            "clean_text": "node JS was not created",
+            "summary": "Node.js was not invented",
+            "keywords": []
+        },
+        {
+            "chunk_id": 33,
+            "start": 154.3,
+            "end": 157.3,
+            "text": " And the node JS was created in a very popular run time.",
+            "clean_text": "The Node.js was created in a very popular runtime.",
+            "summary": "Node.js is a popular JavaScript runtime",
+            "keywords": [
+                "Node.js",
+                "JavaScript",
+                "runtime"
+            ]
+        },
+        {
+            "chunk_id": 34,
+            "start": 157.3,
+            "end": 162.3,
+            "text": " And in many other run times, Javascript was also out of browser.",
+            "clean_text": "Javascript was also out of browser at many other run times",
+            "summary": "Javascript was also out of browser",
+            "keywords": []
+        },
+        {
+            "chunk_id": 35,
+            "start": 162.3,
+            "end": 166.3,
+            "text": " So, Javascript was used in the outside and outside.",
+            "clean_text": "Javascript was used",
+            "summary": "The use of JavaScript is mentioned.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 36,
+            "start": 166.3,
+            "end": 171.3,
+            "text": " And in 2018, node JS was used in millions of developers.",
+            "clean_text": "And in 2018 node js was used by millions of developers",
+            "summary": "Node.js gained widespread use among developers in 2018",
+            "keywords": [
+                "node",
+                "js",
+                "developers",
+                "widespread",
+                "use"
+            ]
+        },
+        {
+            "chunk_id": 37,
+            "start": 171.3,
+            "end": 177.3,
+            "text": " But the node JS was used in the first batch of packages in the world.",
+            "clean_text": "the node js was used in the first batch of packages in the world",
+            "summary": "Node.js was used in the first batch of packages worldwide",
+            "keywords": []
+        },
+        {
+            "chunk_id": 38,
+            "start": 177.3,
+            "end": 180.3,
+            "text": " Javascript has introduced a new version of Javascript in 2015.",
+            "clean_text": "Javascript has introduced a new version of Javascript in 2015",
+            "summary": "A new version of JavaScript was introduced in 2015",
+            "keywords": []
+        },
+        {
+            "chunk_id": 39,
+            "start": 180.3,
+            "end": 182.3,
+            "text": " Because it was a major change.",
+            "clean_text": "Because it was a major change",
+            "summary": "It was a significant alteration",
+            "keywords": []
+        },
+        {
+            "chunk_id": 40,
+            "start": 182.3,
+            "end": 184.3,
+            "text": " It was used as ES6.",
+            "clean_text": "It was used as ES6",
+            "summary": "A programming language used for development.",
+            "keywords": [
+                "programming language",
+                "ES6"
+            ]
+        },
+        {
+            "chunk_id": 41,
+            "start": 184.3,
+            "end": 188.3,
+            "text": " And it was introduced in very major syntactical changes.",
+            "clean_text": "And it was introduced in very major syntactical changes",
+            "summary": "The system was updated with significant syntax changes",
+            "keywords": []
+        },
+        {
+            "chunk_id": 42,
+            "start": 188.3,
+            "end": 191.3,
+            "text": " And some of them had ES6 modules, iterators,",
+            "clean_text": "ES6 modules and iterators",
+            "summary": "The transcript mentions ES6 modules and iterators",
+            "keywords": [
+                "ES6",
+                "modules",
+                "iterators"
+            ]
+        },
+        {
+            "chunk_id": 43,
+            "start": 191.3,
+            "end": 194.3,
+            "text": " 4 of loops, python style generators,",
+            "clean_text": "4 of loop generators Python style",
+            "summary": "Generators in Python",
+            "keywords": [
+                "loop",
+                "generators",
+                "Python"
+            ]
+        },
+        {
+            "chunk_id": 44,
+            "start": 194.3,
+            "end": 198.3,
+            "text": " little const keywords, promises, template literals.",
+            "clean_text": "const keywords promises template literals",
+            "summary": "The speaker mentions several programming concepts.",
+            "keywords": [
+                "const",
+                "keywords",
+                "promises",
+                "template_literals"
+            ]
+        },
+        {
+            "chunk_id": 45,
+            "start": 199.3,
+            "end": 201.3,
+            "text": " So, Javascript is now used in history.",
+            "clean_text": "Javascript is now used in history",
+            "summary": "Javascript is currently used in historical context",
+            "keywords": []
+        },
+        {
+            "chunk_id": 46,
+            "start": 201.3,
+            "end": 204.3,
+            "text": " And Javascript's syntax is a little more interesting.",
+            "clean_text": "Javascripts syntax is a little more interesting",
+            "summary": "JavaScript syntax is more complex than some other languages",
+            "keywords": [
+                "javascript",
+                "syntax"
+            ]
+        },
+        {
+            "chunk_id": 47,
+            "start": 204.3,
+            "end": 208.3,
+            "text": " In browsers, Javascript is used to lock the console.",
+            "clean_text": "In browsers, JavaScript is used to lock the console.",
+            "summary": "JavaScript locks the browser console.",
+            "keywords": [
+                "JavaScript",
+                "browser",
+                "console"
+            ]
+        },
+        {
+            "chunk_id": 48,
+            "start": 208.3,
+            "end": 213.3,
+            "text": " In this console, Javascript errors warnings and custom messages are spread.",
+            "clean_text": "Javascript errors, warnings, and custom messages are spread.",
+            "summary": "Javascript errors and warnings are present.",
+            "keywords": [
+                "Javascript",
+                "errors",
+                "warnings"
+            ]
+        },
+        {
+            "chunk_id": 49,
+            "start": 213.3,
+            "end": 217.3,
+            "text": " You can use the console to print something in the console.",
+            "clean_text": "You can use the console to print something in the console",
+            "summary": "",
+            "keywords": []
+        },
+        {
+            "chunk_id": 50,
+            "start": 217.3,
+            "end": 220.3,
+            "text": " Comments are also used in Javascript.",
+            "clean_text": "Comments are also used in Javascript",
+            "summary": "Comments are used in JavaScript",
+            "keywords": [
+                "comments",
+                "javascript"
+            ]
+        },
+        {
+            "chunk_id": 51,
+            "start": 220.3,
+            "end": 222.3,
+            "text": " The Javascript does not pass the password.",
+            "clean_text": "The JavaScript does not pass the password",
+            "summary": "JavaScript does not pass the password",
+            "keywords": [
+                "password",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 52,
+            "start": 222.3,
+            "end": 225.3,
+            "text": " And the valid code of Javascript does not pass.",
+            "clean_text": "the valid code of javascript does not pass",
+            "summary": "The given JavaScript code is invalid.",
+            "keywords": [
+                "JavaScript",
+                "code",
+                "invalid"
+            ]
+        },
+        {
+            "chunk_id": 53,
+            "start": 226.3,
+            "end": 229.3,
+            "text": " Javascript has a single line command to write a syntax.",
+            "clean_text": "Javascript has a single line command to write a syntax.",
+            "summary": "Javascript can write a syntax in one line.",
+            "keywords": [
+                "Javascript",
+                "syntax",
+                "command"
+            ]
+        },
+        {
+            "chunk_id": 54,
+            "start": 229.3,
+            "end": 232.3,
+            "text": " And multi-line commands to write a syntax.",
+            "clean_text": "write a syntax",
+            "summary": "The command to be written is not specified.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 55,
+            "start": 232.3,
+            "end": 237.3,
+            "text": " You can declare variables where, let and const keyword.",
+            "clean_text": "You can declare variables where, let and const keyword.",
+            "summary": "Variables declared with let or const in JavaScript",
+            "keywords": [
+                "let",
+                "const",
+                "variables",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 56,
+            "start": 237.3,
+            "end": 242.3,
+            "text": " If you use the word where keyword, then you can declare variables.",
+            "clean_text": "if you use the word where keyword, then you can declare variables.",
+            "summary": "Variables can be declared using the 'where' keyword.",
+            "keywords": [
+                "variables",
+                "declare",
+                "keyword"
+            ]
+        },
+        {
+            "chunk_id": 57,
+            "start": 242.3,
+            "end": 244.3,
+            "text": " You can change variables.",
+            "clean_text": "You can change variables",
+            "summary": "Changes to variables are allowed.",
+            "keywords": [
+                "change",
+                "variables"
+            ]
+        },
+        {
+            "chunk_id": 58,
+            "start": 244.3,
+            "end": 248.3,
+            "text": " If you use the word let, then you can't declare variables.",
+            "clean_text": "If you use the word let, then you can't declare variables.",
+            "summary": "You cannot declare variables using the 'let' keyword",
+            "keywords": [
+                "let",
+                "declare",
+                "variables"
+            ]
+        },
+        {
+            "chunk_id": 59,
+            "start": 248.3,
+            "end": 251.3,
+            "text": " But you can update the variables.",
+            "clean_text": "you can update the variables",
+            "summary": "User can update variables.",
+            "keywords": [
+                "update",
+                "variables"
+            ]
+        },
+        {
+            "chunk_id": 60,
+            "start": 251.3,
+            "end": 256.3,
+            "text": " But if you use const, then you can't update the variables.",
+            "clean_text": "if you use const then you can't update the variables",
+            "summary": "You cannot update variables after using 'const'.",
+            "keywords": [
+                "const",
+                "update",
+                "variables"
+            ]
+        },
+        {
+            "chunk_id": 61,
+            "start": 256.3,
+            "end": 258.3,
+            "text": " And you can't declare them.",
+            "clean_text": "And you can't declare them",
+            "summary": "You cannot declare these entities",
+            "keywords": [
+                "declare",
+                "entities"
+            ]
+        },
+        {
+            "chunk_id": 62,
+            "start": 258.3,
+            "end": 261.3,
+            "text": " Another difference between let and where,",
+            "clean_text": "Another difference between let and where",
+            "summary": "The distinction between let and where in programming is notable.",
+            "keywords": [
+                "let",
+                "where",
+                "programming",
+                "distinction"
+            ]
+        },
+        {
+            "chunk_id": 63,
+            "start": 261.3,
+            "end": 265.3,
+            "text": " where the initialized variable's initial value is undefined.",
+            "clean_text": "where the initialized variable’s initial value is undefined",
+            "summary": "The variable has no initial value.",
+            "keywords": [
+                "undefined",
+                "variable"
+            ]
+        },
+        {
+            "chunk_id": 64,
+            "start": 265.3,
+            "end": 269.3,
+            "text": " But the initialized variable's value is undefined.",
+            "clean_text": "initialized variable",
+            "summary": "Variable has an undefined value.",
+            "keywords": [
+                "undefined",
+                "variable"
+            ]
+        },
+        {
+            "chunk_id": 65,
+            "start": 269.3,
+            "end": 273.3,
+            "text": " You can use the Javascript in the arithmetic operators.",
+            "clean_text": "You can use the Javascript in the arithmetic operators",
+            "summary": "Can be used with arithmetic operators",
+            "keywords": [
+                "javascript",
+                "arithmetic operators"
+            ]
+        },
+        {
+            "chunk_id": 66,
+            "start": 273.3,
+            "end": 275.3,
+            "text": " Javascript has two types of data types.",
+            "clean_text": "Javascript has two types of data types",
+            "summary": "Javascript has two types of data types",
+            "keywords": []
+        },
+        {
+            "chunk_id": 67,
+            "start": 275.3,
+            "end": 277.3,
+            "text": " Primitive values and objects.",
+            "clean_text": "Primitive values and objects",
+            "summary": "The topic discussed is about primitive values and objects.",
+            "keywords": [
+                "primitive",
+                "values",
+                "objects"
+            ]
+        },
+        {
+            "chunk_id": 68,
+            "start": 277.3,
+            "end": 279.3,
+            "text": " Primitive values are immutable data.",
+            "clean_text": "Primitive values are immutable data",
+            "summary": "Immutable data is a fundamental concept in programming.",
+            "keywords": [
+                "primitive",
+                "immutable",
+                "data"
+            ]
+        },
+        {
+            "chunk_id": 69,
+            "start": 279.3,
+            "end": 281.3,
+            "text": " The lowest level of this language.",
+            "clean_text": "the lowest level of this language",
+            "summary": "The language's fundamental structure",
+            "keywords": [
+                "level",
+                "language",
+                "structure"
+            ]
+        },
+        {
+            "chunk_id": 70,
+            "start": 281.3,
+            "end": 284.3,
+            "text": " Javascript has seven primitive data types.",
+            "clean_text": "Javascript has seven primitive data types",
+            "summary": "Javascript has seven primitive data types",
+            "keywords": []
+        },
+        {
+            "chunk_id": 71,
+            "start": 284.3,
+            "end": 286.3,
+            "text": " Which you can use on the screen.",
+            "clean_text": "Which you can use on the screen",
+            "summary": "The subject can be used on the screen",
+            "keywords": [
+                "screen",
+                "subject"
+            ]
+        },
+        {
+            "chunk_id": 72,
+            "start": 286.3,
+            "end": 288.3,
+            "text": " You can create objects in Javascript.",
+            "clean_text": "You can create objects in JavaScript",
+            "summary": "JavaScript allows creating objects",
+            "keywords": [
+                "objects",
+                "JavaScript",
+                "create"
+            ]
+        },
+        {
+            "chunk_id": 73,
+            "start": 288.3,
+            "end": 290.3,
+            "text": " You can write key value pairs.",
+            "clean_text": "You can write key-value pairs.",
+            "summary": "This person is telling us how to write a key-value pair",
+            "keywords": []
+        },
+        {
+            "chunk_id": 74,
+            "start": 290.3,
+            "end": 294.3,
+            "text": " And in the object, the syntax of the keys is used from this block.",
+            "clean_text": "And in the object the syntax of the keys is used",
+            "summary": "The syntax of the keys is used in objects.",
+            "keywords": [
+                "syntax",
+                "keys",
+                "object"
+            ]
+        },
+        {
+            "chunk_id": 75,
+            "start": 294.3,
+            "end": 297.3,
+            "text": " You can change an object.",
+            "clean_text": "You can change an object",
+            "summary": "It is possible to modify an object",
+            "keywords": [
+                "change",
+                "object",
+                "modify"
+            ]
+        },
+        {
+            "chunk_id": 76,
+            "start": 297.3,
+            "end": 299.3,
+            "text": " Use some syntax of this block.",
+            "clean_text": "Use some syntax of this block",
+            "summary": "The speaker is using a specific format to present information.",
+            "keywords": [
+                "syntax",
+                "block",
+                "format",
+                "present",
+                "information"
+            ]
+        },
+        {
+            "chunk_id": 77,
+            "start": 299.3,
+            "end": 301.3,
+            "text": " And you can print an object.",
+            "clean_text": "And you can print an object",
+            "summary": "You can print objects",
+            "keywords": []
+        },
+        {
+            "chunk_id": 78,
+            "start": 301.3,
+            "end": 303.3,
+            "text": " Use some syntax of this block.",
+            "clean_text": "Use some syntax of this block.",
+            "summary": "The speaker is using a specific syntax in the given block.",
+            "keywords": [
+                "syntax",
+                "block"
+            ]
+        },
+        {
+            "chunk_id": 79,
+            "start": 303.3,
+            "end": 305.3,
+            "text": " You can create nested objects.",
+            "clean_text": "You can create nested objects",
+            "summary": "Create nested objects",
+            "keywords": []
+        },
+        {
+            "chunk_id": 80,
+            "start": 305.3,
+            "end": 308.3,
+            "text": " You can use some syntax of this block.",
+            "clean_text": "You can use some syntax of this block.",
+            "summary": "The speaker describes a block with usage syntax",
+            "keywords": [
+                "syntax",
+                "block",
+                "usage"
+            ]
+        },
+        {
+            "chunk_id": 81,
+            "start": 308.3,
+            "end": 311.3,
+            "text": " You can use Javascript in the event of infalls.",
+            "clean_text": "You can use JavaScript in the event of failures.",
+            "summary": "JavaScript can be used during system failures.",
+            "keywords": [
+                "JavaScript",
+                "failures"
+            ]
+        },
+        {
+            "chunk_id": 82,
+            "start": 311.3,
+            "end": 314.3,
+            "text": " You can put it in the event of infalls.",
+            "clean_text": "You can put it in the event of infalls",
+            "summary": "Put something in case of errors",
+            "keywords": []
+        },
+        {
+            "chunk_id": 83,
+            "start": 314.3,
+            "end": 316.3,
+            "text": " The tree falls.",
+            "clean_text": "The tree fell.",
+            "summary": "A tree has fallen down.",
+            "keywords": [
+                "tree",
+                "fell"
+            ]
+        },
+        {
+            "chunk_id": 84,
+            "start": 316.3,
+            "end": 319.3,
+            "text": " If the tree falls, the code will be executed.",
+            "clean_text": "If the tree falls the code will be executed",
+            "summary": "Code will be executed if tree falls",
+            "keywords": [
+                "tree",
+                "code",
+                "executed"
+            ]
+        },
+        {
+            "chunk_id": 85,
+            "start": 319.3,
+            "end": 322.3,
+            "text": " If the code is false, the code will be executed.",
+            "clean_text": "If the code is false, the code will be executed.",
+            "summary": "Code execution based on boolean value",
+            "keywords": [
+                "code",
+                "execution",
+                "boolean",
+                "value"
+            ]
+        },
+        {
+            "chunk_id": 86,
+            "start": 322.3,
+            "end": 325.3,
+            "text": " The syntax of infalls is used from this block.",
+            "clean_text": "the syntax of infalls is used from this block",
+            "summary": "This is a block with infall syntax",
+            "keywords": []
+        },
+        {
+            "chunk_id": 87,
+            "start": 325.3,
+            "end": 329.3,
+            "text": " And you can write it in the event of infalls.",
+            "clean_text": "And you can write it in the event of infalls.",
+            "summary": "Write it in case of failures.",
+            "keywords": [
+                "infalls",
+                "failures"
+            ]
+        },
+        {
+            "chunk_id": 88,
+            "start": 329.3,
+            "end": 332.3,
+            "text": " Javascript has a switch case statements.",
+            "clean_text": "Javascript has a switch case statement.",
+            "summary": "It has a switch case statement",
+            "keywords": [
+                "switch",
+                "case",
+                "javascript"
+            ]
+        },
+        {
+            "chunk_id": 89,
+            "start": 332.3,
+            "end": 336.3,
+            "text": " Which are used in the event of a variable's value.",
+            "clean_text": "used in the event of a variable",
+            "summary": "This refers to the use of a variable in a specific situation.",
+            "keywords": [
+                "variable",
+                "event",
+                "value"
+            ]
+        },
+        {
+            "chunk_id": 90,
+            "start": 336.3,
+            "end": 339.3,
+            "text": " You can write it in the event of a variable's value.",
+            "clean_text": "You can write it in the event of a variable's value",
+            "summary": "Describe how to input data for a variable's value",
+            "keywords": [
+                "write",
+                "event",
+                "variable",
+                "value"
+            ]
+        },
+        {
+            "chunk_id": 91,
+            "start": 339.3,
+            "end": 342.3,
+            "text": " You can create a switch case syntax in Javascript.",
+            "clean_text": "You can create a switch case syntax in Javascript",
+            "summary": "Switch case syntax available in JavaScript",
+            "keywords": [
+                "switch",
+                "case",
+                "syntax",
+                "javascript"
+            ]
+        },
+        {
+            "chunk_id": 92,
+            "start": 342.3,
+            "end": 345.3,
+            "text": " There are many types of loops in Javascript.",
+            "clean_text": "There are many types of loops in JavaScript",
+            "summary": "There are several types of loops in JavaScript.",
+            "keywords": [
+                "loops",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 93,
+            "start": 345.3,
+            "end": 348.3,
+            "text": " For each loop, for off loop, for two while loops.",
+            "clean_text": "For each loop, for off loop, for two while loops.",
+            "summary": "Discussion of different types of loops.",
+            "keywords": [
+                "loops",
+                "programming"
+            ]
+        },
+        {
+            "chunk_id": 94,
+            "start": 348.3,
+            "end": 351.3,
+            "text": " For loop syntax, there are some types of loops.",
+            "clean_text": "For loop syntax, there are some types of loops.",
+            "summary": "There are different types of for loop syntax",
+            "keywords": [
+                "for",
+                "loop",
+                "syntax"
+            ]
+        },
+        {
+            "chunk_id": 95,
+            "start": 351.3,
+            "end": 354.3,
+            "text": " For each loop syntax, there are some types of loops.",
+            "clean_text": "For each loop syntax, there are some types of loops",
+            "summary": "There are different types of loops in for each loop syntax",
+            "keywords": [
+                "for",
+                "each",
+                "loop",
+                "types"
+            ]
+        },
+        {
+            "chunk_id": 96,
+            "start": 354.3,
+            "end": 359.3,
+            "text": " And for off loop syntax, there are some types of Javascript.",
+            "clean_text": "and for off loop syntax there are some types of javascript",
+            "summary": "Types of JavaScript",
+            "keywords": [
+                "off",
+                "loop",
+                "syntax",
+                "javascript"
+            ]
+        },
+        {
+            "chunk_id": 97,
+            "start": 359.3,
+            "end": 362.3,
+            "text": " You can create some types of loops in Javascript.",
+            "clean_text": "You can create some types of loops in JavaScript",
+            "summary": "JavaScript supports various loop types.",
+            "keywords": [
+                "loops",
+                "JavaScript",
+                "types"
+            ]
+        },
+        {
+            "chunk_id": 98,
+            "start": 362.3,
+            "end": 366.3,
+            "text": " And for two while loops, you can write something in Javascript.",
+            "clean_text": "For two while loops, you can write something in Javascript.",
+            "summary": "You can write code in JavaScript using while loops",
+            "keywords": [
+                "while",
+                "loops",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 99,
+            "start": 366.3,
+            "end": 371.3,
+            "text": " You can use some type of function in Javascript to separate logic.",
+            "clean_text": "You can use some type of function in JavaScript to separate logic",
+            "summary": "Separate logic using a function in JavaScript",
+            "keywords": [
+                "function",
+                "JavaScript",
+                "logic"
+            ]
+        },
+        {
+            "chunk_id": 100,
+            "start": 371.3,
+            "end": 374.3,
+            "text": " You can use some type of function in Javascript.",
+            "clean_text": "You can use some type of function in JavaScript",
+            "summary": "A programming language function can be used",
+            "keywords": []
+        },
+        {
+            "chunk_id": 101,
+            "start": 374.3,
+            "end": 378.3,
+            "text": " You can call these functions in Javascript.",
+            "clean_text": "You can call these functions in Javascript",
+            "summary": "Functions can be called in JavaScript",
+            "keywords": []
+        },
+        {
+            "chunk_id": 102,
+            "start": 378.3,
+            "end": 381.3,
+            "text": " This is a concept of Javascript.",
+            "clean_text": "javascript",
+            "summary": "JavaScript is a programming language.",
+            "keywords": [
+                "javascript",
+                "programming",
+                "language"
+            ]
+        },
+        {
+            "chunk_id": 103,
+            "start": 381.3,
+            "end": 384.3,
+            "text": " You can write something in Javascript.",
+            "clean_text": "You can write something in JavaScript",
+            "summary": "JavaScript is a programming language",
+            "keywords": [
+                "write",
+                "JavaScript",
+                "programming"
+            ]
+        },
+        {
+            "chunk_id": 104,
+            "start": 384.3,
+            "end": 387.3,
+            "text": " This is a very convenient syntax function.",
+            "clean_text": "This is a very convenient syntax function",
+            "summary": "The transcript discusses the convenience of a syntax function",
+            "keywords": [
+                "convenient",
+                "syntax",
+                "function"
+            ]
+        },
+        {
+            "chunk_id": 105,
+            "start": 387.3,
+            "end": 391.3,
+            "text": " And with this, there are some differences in Javascript.",
+            "clean_text": "there are some differences in javascript",
+            "summary": "The given text highlights the existence of differences in JavaScript.",
+            "keywords": [
+                "differences",
+                "javascript"
+            ]
+        },
+        {
+            "chunk_id": 106,
+            "start": 391.3,
+            "end": 394.3,
+            "text": " But there are events that you can listen to.",
+            "clean_text": "there are events that you can listen to",
+            "summary": "Some audio recordings of events available.",
+            "keywords": [
+                "events",
+                "listen",
+                "recordings"
+            ]
+        },
+        {
+            "chunk_id": 107,
+            "start": 394.3,
+            "end": 400.3,
+            "text": " Like if a user clicks on an element or a user defined by a custom event.",
+            "clean_text": "like if a user clicks on an element or a user defined by a custom event",
+            "summary": "When a user interacts with the system, they can trigger various events.",
+            "keywords": [
+                "user interaction",
+                "event triggered",
+                "system response"
+            ]
+        },
+        {
+            "chunk_id": 108,
+            "start": 400.3,
+            "end": 403.3,
+            "text": " You can write something in Javascript.",
+            "clean_text": "You can write something in JavaScript",
+            "summary": "JavaScript is a programming language",
+            "keywords": [
+                "JavaScript",
+                "programming",
+                "language"
+            ]
+        },
+        {
+            "chunk_id": 109,
+            "start": 403.3,
+            "end": 406.3,
+            "text": " You can see in this code that you will click on the button.",
+            "clean_text": "You can see in this code that you will click on the button.",
+            "summary": "To use the feature, simply click on the provided button.",
+            "keywords": [
+                "click",
+                "button"
+            ]
+        },
+        {
+            "chunk_id": 110,
+            "start": 406.3,
+            "end": 408.3,
+            "text": " So you will print it on the console.",
+            "clean_text": "print it on the console",
+            "summary": "The speaker is giving instructions.",
+            "keywords": [
+                "print",
+                "console"
+            ]
+        },
+        {
+            "chunk_id": 111,
+            "start": 408.3,
+            "end": 409.3,
+            "text": " Happy birthday.",
+            "clean_text": "Happy birthday",
+            "summary": "It's someone's birthday",
+            "keywords": []
+        },
+        {
+            "chunk_id": 112,
+            "start": 409.3,
+            "end": 412.3,
+            "text": " You can create a syntax in Javascript.",
+            "clean_text": "You can create a syntax in Javascript",
+            "summary": "A syntax can be created in JavaScript",
+            "keywords": [
+                "syntax",
+                "Javascript"
+            ]
+        },
+        {
+            "chunk_id": 113,
+            "start": 412.3,
+            "end": 414.3,
+            "text": " These are the important methods of these strings.",
+            "clean_text": "These are the important methods of these strings",
+            "summary": "Methods for working with string data",
+            "keywords": [
+                "methods",
+                "strings"
+            ]
+        },
+        {
+            "chunk_id": 114,
+            "start": 414.3,
+            "end": 417.3,
+            "text": " And these are the uses of these tools on the screen.",
+            "clean_text": "These are the uses of these tools on the screen.",
+            "summary": "The tool uses",
+            "keywords": []
+        },
+        {
+            "chunk_id": 115,
+            "start": 417.3,
+            "end": 420.3,
+            "text": " You can use Javascript using template literals.",
+            "clean_text": "You can use JavaScript using template literals.",
+            "summary": "Use JavaScript with template literals",
+            "keywords": [
+                "JavaScript",
+                "template literals"
+            ]
+        },
+        {
+            "chunk_id": 116,
+            "start": 420.3,
+            "end": 422.3,
+            "text": " You can embed the variables in the string.",
+            "clean_text": "You can embed the variables in the string",
+            "summary": "This is a test for RAG system",
+            "keywords": []
+        },
+        {
+            "chunk_id": 117,
+            "start": 422.3,
+            "end": 426.3,
+            "text": " You can see the syntax of template literals from this tool.",
+            "clean_text": "You can see the syntax of template literals from this tool.",
+            "summary": "Template literal syntax",
+            "keywords": [
+                "template",
+                "literal",
+                "syntax"
+            ]
+        },
+        {
+            "chunk_id": 118,
+            "start": 426.3,
+            "end": 429.3,
+            "text": " You can print the variable directly in the string.",
+            "clean_text": "You can print the variable directly in the string.",
+            "summary": "Prints variable in a string",
+            "keywords": [
+                "print",
+                "variable",
+                "string"
+            ]
+        },
+        {
+            "chunk_id": 119,
+            "start": 429.3,
+            "end": 432.3,
+            "text": " Javascript has some methods of numbers in the script.",
+            "clean_text": "Javascript has some methods of numbers in the script.",
+            "summary": "JavaScript has number manipulation methods",
+            "keywords": [
+                "javascript",
+                "number",
+                "methods"
+            ]
+        },
+        {
+            "chunk_id": 120,
+            "start": 432.3,
+            "end": 434.3,
+            "text": " Which you can use in the screen.",
+            "clean_text": "Which you can use in the screen.",
+            "summary": "The device can be used on screens.",
+            "keywords": [
+                "use",
+                "screen",
+                "device"
+            ]
+        },
+        {
+            "chunk_id": 121,
+            "start": 434.3,
+            "end": 437.3,
+            "text": " You can use any collection of elements to make these things.",
+            "clean_text": "You can use any collection of elements to make these things.",
+            "summary": "These things can be made with various collections of elements.",
+            "keywords": [
+                "elements",
+                "collection",
+                "things"
+            ]
+        },
+        {
+            "chunk_id": 122,
+            "start": 437.3,
+            "end": 439.3,
+            "text": " Which you can use in the script.",
+            "clean_text": "Which you can use in the script",
+            "summary": "The transcript contains a sentence that can be used in a script.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 123,
+            "start": 439.3,
+            "end": 442.3,
+            "text": " You can use any important methods in the screen.",
+            "clean_text": "You can use any important methods in the screen",
+            "summary": "The user can utilize relevant methods on the screen.",
+            "keywords": [
+                "methods",
+                "screen"
+            ]
+        },
+        {
+            "chunk_id": 124,
+            "start": 442.3,
+            "end": 444.3,
+            "text": " You can use a date object in Javascript.",
+            "clean_text": "You can use a date object in JavaScript",
+            "summary": "Use of date object in JavaScript is possible",
+            "keywords": [
+                "date",
+                "object",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 125,
+            "start": 444.3,
+            "end": 446.3,
+            "text": " Which you can help in representing the date.",
+            "clean_text": "Which you can help in representing the date",
+            "summary": "Can assist with date representation",
+            "keywords": [
+                "date",
+                "representation"
+            ]
+        },
+        {
+            "chunk_id": 126,
+            "start": 446.3,
+            "end": 449.3,
+            "text": " You can use some date object like this.",
+            "clean_text": "You can use some date object like this.",
+            "summary": "The speaker explains how to format a date object.",
+            "keywords": [
+                "date",
+                "object"
+            ]
+        },
+        {
+            "chunk_id": 127,
+            "start": 449.3,
+            "end": 452.3,
+            "text": " You can use Javascript type of operator.",
+            "clean_text": "You can use JavaScript type of operator",
+            "summary": "JavaScript operators",
+            "keywords": [
+                "JavaScript",
+                "operators"
+            ]
+        },
+        {
+            "chunk_id": 128,
+            "start": 452.3,
+            "end": 456.3,
+            "text": " You can find out that any variable type is available.",
+            "clean_text": "you can find out that any variable type is available",
+            "summary": "Any variable type is available.",
+            "keywords": [
+                "variable",
+                "type",
+                "available"
+            ]
+        },
+        {
+            "chunk_id": 129,
+            "start": 456.3,
+            "end": 459.3,
+            "text": " The syntax of type of operator is from this tool.",
+            "clean_text": "The syntax of type of operator is from this tool",
+            "summary": "This tool provides information about the syntax of operators",
+            "keywords": [
+                "syntax",
+                "operator",
+                "tool"
+            ]
+        },
+        {
+            "chunk_id": 130,
+            "start": 459.3,
+            "end": 461.3,
+            "text": " Javascript has a hosting concept.",
+            "clean_text": "Javascript has a hosting concept",
+            "summary": "Javascript uses hosting for storage and execution",
+            "keywords": [
+                "Javascript",
+                "hosting",
+                "storage",
+                "execution"
+            ]
+        },
+        {
+            "chunk_id": 131,
+            "start": 461.3,
+            "end": 465.3,
+            "text": " Which makes the interpreter variables, classes and functions",
+            "clean_text": "Which makes the interpreter variables, classes and functions",
+            "summary": "Interpreter variables, classes, and functions are made",
+            "keywords": []
+        },
+        {
+            "chunk_id": 132,
+            "start": 465.3,
+            "end": 468.3,
+            "text": " move at the top of the code.",
+            "clean_text": "move at the top of the code",
+            "summary": "The instruction is to place the move at the top of the code.",
+            "keywords": [
+                "move",
+                "at",
+                "top",
+                "of",
+                "the",
+                "code"
+            ]
+        },
+        {
+            "chunk_id": 133,
+            "start": 468.3,
+            "end": 471.3,
+            "text": " This is used before the interpreter code execution.",
+            "clean_text": "This is used before the interpreter code execution",
+            "summary": "The text is a preamble used before the interpreter code executes",
+            "keywords": []
+        },
+        {
+            "chunk_id": 134,
+            "start": 471.3,
+            "end": 473.3,
+            "text": " Javascript has a object-oriented programming language.",
+            "clean_text": "Javascript has an object-oriented programming language",
+            "summary": "Javascript uses object-oriented programming",
+            "keywords": [
+                "javascript",
+                "object-oriented",
+                "programming",
+                "language"
+            ]
+        },
+        {
+            "chunk_id": 135,
+            "start": 473.3,
+            "end": 476.3,
+            "text": " You can create classes in Javascript.",
+            "clean_text": "You can create classes in JavaScript",
+            "summary": "JavaScript classes can be created",
+            "keywords": [
+                "classes",
+                "JavaScript"
+            ]
+        },
+        {
+            "chunk_id": 136,
+            "start": 476.3,
+            "end": 479.3,
+            "text": " You can invoke any constructors.",
+            "clean_text": "You can invoke any constructors.",
+            "summary": "Ability to create objects using constructors",
+            "keywords": [
+                "constructors",
+                "create",
+                "objects"
+            ]
+        },
+        {
+            "chunk_id": 137,
+            "start": 479.3,
+            "end": 482.3,
+            "text": " You can use Javascript in inheritance.",
+            "clean_text": "You can use JavaScript in inheritance",
+            "summary": "JavaScript can be used for inheritance",
+            "keywords": [
+                "inheri",
+                "tance",
+                "Javscript",
+                "inheritance"
+            ]
+        },
+        {
+            "chunk_id": 138,
+            "start": 482.3,
+            "end": 485.3,
+            "text": " Javascript has a disk.",
+            "clean_text": "Javascript has a disk",
+            "summary": "The system contains a physical storage device.",
+            "keywords": [
+                "Javascript",
+                "disk"
+            ]
+        },
+        {
+            "chunk_id": 139,
+            "start": 485.3,
+            "end": 489.3,
+            "text": " Which is used to reference the current object.",
+            "clean_text": "which is used to reference the current object",
+            "summary": "The object is referenced using this method.",
+            "keywords": [
+                "object",
+                "reference",
+                "current"
+            ]
+        },
+        {
+            "chunk_id": 140,
+            "start": 489.3,
+            "end": 492.3,
+            "text": " If you write something in the class,",
+            "clean_text": "write something in the class",
+            "summary": "Students should follow classroom rules.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 141,
+            "start": 492.3,
+            "end": 494.3,
+            "text": " you are talking about the object.",
+            "clean_text": "you are talking about the object",
+            "summary": "The speaker is discussing an object.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 142,
+            "start": 494.3,
+            "end": 496.3,
+            "text": " Which is now created.",
+            "clean_text": "Which is now created",
+            "summary": "The topic has been created.",
+            "keywords": [
+                "now",
+                "created"
+            ]
+        },
+        {
+            "chunk_id": 143,
+            "start": 496.3,
+            "end": 498.3,
+            "text": " This is the syntax of Javascript.",
+            "clean_text": "This is the syntax of JavaScript",
+            "summary": "Syntax for JavaScript programming language",
+            "keywords": [
+                "JavaScript",
+                "syntax",
+                "programming"
+            ]
+        },
+        {
+            "chunk_id": 144,
+            "start": 498.3,
+            "end": 501.3,
+            "text": " You have learnt a lot from today's video about Javascript.",
+            "clean_text": "You have learnt a lot from today",
+            "summary": "Learned a lot from the video",
+            "keywords": []
+        },
+        {
+            "chunk_id": 145,
+            "start": 501.3,
+            "end": 504.3,
+            "text": " I have made many courses in Javascript.",
+            "clean_text": "I have made many courses in Javascript",
+            "summary": "The speaker has created multiple courses on JavaScript.",
+            "keywords": [
+                "JavaScript",
+                "courses"
+            ]
+        },
+        {
+            "chunk_id": 146,
+            "start": 504.3,
+            "end": 508.3,
+            "text": " I will give you a Javascript cheat sheet in the description.",
+            "clean_text": "I will give you a Javascript cheat sheet in the description",
+            "summary": "A Javascript cheat sheet will be provided.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 147,
+            "start": 508.3,
+            "end": 512.3,
+            "text": " Thank you so much for watching this video.",
+            "clean_text": "Thank you so much for watching this video",
+            "summary": "Video thank you",
+            "keywords": []
+        },
+        {
+            "chunk_id": 148,
+            "start": 512.3,
+            "end": 515.3,
+            "text": " I will see you next time.",
+            "clean_text": "I will see you next time.",
+            "summary": "Will meet again",
+            "keywords": []
+        },
+        {
+            "chunk_id": 149,
+            "start": 531.3,
+            "end": 533.3,
+            "text": " Bye.",
+            "clean_text": "Bye",
+            "summary": "The speaker said goodbye",
+            "keywords": []
+        }
+    ]
+}

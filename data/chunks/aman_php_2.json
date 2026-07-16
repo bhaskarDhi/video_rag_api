@@ -1,0 +1,971 @@
+{
+    "text": " PHP, a server-side scripting language used to create dynamic websites. Despite claims that it's been considered dead for a decade, PHP is still used in almost 78% of all websites including some popular ones like Facebook, Wikipedia and Flipkart. Originally, PHP was an abbreviation for personal home page, but now it is a recursive acronym for PHP Hypertext Pre-Processor. Well, this is confusing, I prefer the earlier one. Anyway, PHP development began in 1923, when Rasmus led off created programs in C to manage his personal website. And the rest is history. You can directly write PHP code inside your HTML file, and while doing that, change your HTML file extension from .html to .php. But this creates a problem as we can see raw HTML inside the web browser. How to fix this? Well, as I told you earlier, PHP is a server-side scripting language, so we need a server that will execute our PHP file and then show result in our web browser. For this, we can use XAM, which can be installed on all major operating systems including my favorite Linux operating systems. So download and install it. After that, you get this control panel, which is very important because it is a control panel. Since we will be only using PHP, click on this start button, which will start our Apache server. Now go to the folder where you have installed XAM, then inside htdocs, create a new folder for all your code, and open your favorite text editor in that folder to start writing. Now to view your file in the web browser, go to localhost slash your folder name, then your file name, and you will see your file. It is blank because I have not written anything, so let's write our first PHP program. To write PHP code inside html, type angle bracket, question mark, PHP, and then at the end, question mark and angle bracket. Inside this, we can write our PHP program like echo, PHP is great. Just like C or C++, we use a semi-colon at the end of the line. Now we see PHP is great in our web browser. In PHP, we use echo to display output. There are some other functions too, but echo is most commonly used. Now to write comments in PHP, we can use the same syntax as C or C++, that is using two forward slashes. Or you can also use the hash symbol. For multi-line comments, we can use the same forward slash, star, then at the end, star, forward slash. Learning in PHP is the same as in C or C++ language, but declaring variables is not. This is a syntax to declare variables. Dollar variable name equals value. Every variable name must start with a dollar sign like this variable, dollar language, which stores a stream. We consider value of it in our web browser using echo. PHP is weird, and that is because these variables are case sensitive, like these two are completely different. Because the second variable has the letter L capital, and it makes sense, but except variables, everything else is case insensitive, which means no matter if I write echo with a capital H or all capital letters, it will mean the same, and everything will work completely fine. So except variables, everything else is case insensitive, which include function names, class names and even PHP keywords. Speaking of keywords, PHP has more than 80 keywords, and there are 8 primary data types, which include integer, which stores whole numbers, then float, which stores decimal numbers. After that, we have strings, which are used to store a sequence of character. You can store a string in either double or single quotes. Then we have a boolean, which represents true or false. We see one as an output, because true is represented by one. Then we have arrays, which stores a group of values. And like in C, where we have an array of the same data type, in PHP, a array can store values of different data types. Like this array is valid in PHP. We can use the array construct to create an array with values separated by commas. To print elements of an array, we can use printer function in PHP. There are two types of arrays in PHP, indexed array and associative array. This is an indexed array. In this, every value has an index starting from 0. To access the first element, we type the array name and in square brackets, the index of that element. For the first element, it will be 0. In an associative array, we have key value pairs. First, we write the key, then this arrow and then the value. This key value pairs are separated by commas. To get an individual value, we use keys instead of index numbers in associative arrays. These keys can be anything from strings to negative numbers. And even the null value and the funny thing is that we can use null as a key to access that value. Yup, PHP is weird. Anyway, moving on to the next data type, that is objects. You'd be surprised to know that PHP also supports object oriented programming. We can define a class using the class keyword and then create an object of that class using the new keyword and then the class name. To access the element of the class, we can use this arrow symbol and then the element name. Other objects, we have resource, which is a special data type in PHP that refers to an external resource like a file, image, etc. For example, here I am opening the hideouttxt file using the f open function and saving it in the file handle variable. Now, the data type of this file handle variable is a resource. We can check if a variable is a resource or not using the is resource function. So here, if it is a resource, it will be true and our if condition will run. Yup, it is a resource. The next and last data type in PHP is null. If you assign a null value to a variable, then the data type of that variable is null. Same as the is resource function, we can use is null function to check if the variable is of the null data type or not. And same as these two, there are functions to check for other data types. Like is init function checks if the given variable is of the integer data type. This float for the float data type is string for string, is bull for bull in, is array for an array and is object to check for an object. Now let's see some commonly used control statements starting with the if statement. The syntax is similar to C language. First we write if, then the condition and in curly braces, the code to run if the condition is true. We can also add else which will run when the condition is false. This makes jimini human and now the code in this else statement has been executed. Next we have the switch statement which is used to compare the value of a variable with multiple values. First we write switch, then the variable name whose value we will be comparing and then different values to compare. Like if the value of number is 1, this code will execute and then at last a break statement to break out of the switch statement. We can add multiple cases and also a default case which will be executed when no other cases match. Here the value is 1, so the code in case 1 will be executed which is to print 1. If I change the value to 2, the code in case 2 will be executed and if I change it to something else rather than 1 or 2, then it won't match with either of this and the default case will be executed. Then we have the while loop which runs the given code as long as the condition is true. Writing of while loop is so simple, just write while then the condition and then the code to run in curly braces. We see 1 to 10 printed because after the value of the number goes above 10, this less than or equal to condition becomes false and the while loop ends. After this we have the brother of the while loop which is the do while loop. It works almost the same as the while loop. The only difference here is that it runs the given code and checks the condition. If the condition is not true, it won't run again. Like here if I do 11, then also you can see that 11 is displayed in our browser. That is because this part of the code executed which displayed 11 and then the condition was checked. It was false, so this do while loop ended. Next we have the for loop. We use a for loop when we know how many times we want to run a code. For example, if I want to print hello 4 times, I can use a for loop like this. First we write for then inside these brackets, declare a variable that will keep the count of how many times our for loop is executed. Then we will have a condition. We want to print 4 times, so I will do I less than or equal to 4 which means this for loop will run until I is less than or equal to 4. After this after every loop, I will increase the value of I by 1 using this I plus plus this statement and inside curly braces, the code that I want to run and we see hello printed 4 times. Then we have the brother of the for loop which is the for each loop which is used to easily loop over arrays. This is my array and if I want to print all the values of this array, I can use a for each loop. Then the array name as any name you want to give for example value and in the body a co-value. This will print all the values of the array. Here every value of the array is treated as the value variable. If I change this to any other random name like exo exo, then every value of that array will be treated as exo exo variable and our output will be same. What's remaining? Hmm, oh yeah, functions. To define a function, we use the function keyword. Then the function name and in brackets, if it takes any parameters, you can limit empty two and then the code in curly braces. You call the function simply write the function name and parentheses and we see by, we can also pass the value to this function like a name and then we will display by and the given name. So now when calling the function, we need to pass the value of the name to like this. We can directly pass the value and it will work perfectly fine. So that's it for PHP in 10 minutes.",
+    "chunks": [
+        {
+            "chunk_id": 0,
+            "start": 0.0,
+            "end": 4.88,
+            "text": "PHP, a server-side scripting language used to create dynamic websites."
+        },
+        {
+            "chunk_id": 1,
+            "start": 4.88,
+            "end": 9.5,
+            "text": "Despite claims that it's been considered dead for a decade, PHP is still used in almost"
+        },
+        {
+            "chunk_id": 2,
+            "start": 9.5,
+            "end": 15.42,
+            "text": "78% of all websites including some popular ones like Facebook, Wikipedia and Flipkart."
+        },
+        {
+            "chunk_id": 3,
+            "start": 15.42,
+            "end": 22.6,
+            "text": "Originally, PHP was an abbreviation for personal home page, but now it is a recursive"
+        },
+        {
+            "chunk_id": 4,
+            "start": 22.6,
+            "end": 26.68,
+            "text": "acronym for PHP Hypertext Pre-Processor."
+        },
+        {
+            "chunk_id": 5,
+            "start": 26.68,
+            "end": 30.200000000000003,
+            "text": "Well, this is confusing, I prefer the earlier one."
+        },
+        {
+            "chunk_id": 6,
+            "start": 30.200000000000003,
+            "end": 36.84,
+            "text": "Anyway, PHP development began in 1923, when Rasmus led off created programs in C to manage"
+        },
+        {
+            "chunk_id": 7,
+            "start": 36.84,
+            "end": 38.68000000000001,
+            "text": "his personal website."
+        },
+        {
+            "chunk_id": 8,
+            "start": 38.68000000000001,
+            "end": 40.72,
+            "text": "And the rest is history."
+        },
+        {
+            "chunk_id": 9,
+            "start": 40.72,
+            "end": 45.56,
+            "text": "You can directly write PHP code inside your HTML file, and while doing that, change your"
+        },
+        {
+            "chunk_id": 10,
+            "start": 45.56,
+            "end": 49.68000000000001,
+            "text": "HTML file extension from .html to .php."
+        },
+        {
+            "chunk_id": 11,
+            "start": 49.68,
+            "end": 53.76,
+            "text": "But this creates a problem as we can see raw HTML inside the web browser."
+        },
+        {
+            "chunk_id": 12,
+            "start": 53.76,
+            "end": 55.4,
+            "text": "How to fix this?"
+        },
+        {
+            "chunk_id": 13,
+            "start": 55.4,
+            "end": 61.12,
+            "text": "Well, as I told you earlier, PHP is a server-side scripting language, so we need a server that"
+        },
+        {
+            "chunk_id": 14,
+            "start": 61.12,
+            "end": 65.64,
+            "text": "will execute our PHP file and then show result in our web browser."
+        },
+        {
+            "chunk_id": 15,
+            "start": 65.64,
+            "end": 70.76,
+            "text": "For this, we can use XAM, which can be installed on all major operating systems including my"
+        },
+        {
+            "chunk_id": 16,
+            "start": 70.76,
+            "end": 73.03999999999999,
+            "text": "favorite Linux operating systems."
+        },
+        {
+            "chunk_id": 17,
+            "start": 73.03999999999999,
+            "end": 75.52,
+            "text": "So download and install it."
+        },
+        {
+            "chunk_id": 18,
+            "start": 75.52,
+            "end": 80.28,
+            "text": "After that, you get this control panel, which is very important because it is a control"
+        },
+        {
+            "chunk_id": 19,
+            "start": 80.28,
+            "end": 81.28,
+            "text": "panel."
+        },
+        {
+            "chunk_id": 20,
+            "start": 81.28,
+            "end": 86.03999999999999,
+            "text": "Since we will be only using PHP, click on this start button, which will start our Apache"
+        },
+        {
+            "chunk_id": 21,
+            "start": 86.03999999999999,
+            "end": 87.03999999999999,
+            "text": "server."
+        },
+        {
+            "chunk_id": 22,
+            "start": 87.03999999999999,
+            "end": 92.36,
+            "text": "Now go to the folder where you have installed XAM, then inside htdocs, create a new folder"
+        },
+        {
+            "chunk_id": 23,
+            "start": 92.36,
+            "end": 98.19999999999999,
+            "text": "for all your code, and open your favorite text editor in that folder to start writing."
+        },
+        {
+            "chunk_id": 24,
+            "start": 98.19999999999999,
+            "end": 104.24,
+            "text": "Now to view your file in the web browser, go to localhost slash your folder name, then"
+        },
+        {
+            "chunk_id": 25,
+            "start": 104.24,
+            "end": 107.47999999999999,
+            "text": "your file name, and you will see your file."
+        },
+        {
+            "chunk_id": 26,
+            "start": 107.47999999999999,
+            "end": 112.67999999999999,
+            "text": "It is blank because I have not written anything, so let's write our first PHP program."
+        },
+        {
+            "chunk_id": 27,
+            "start": 112.67999999999999,
+            "end": 118.8,
+            "text": "To write PHP code inside html, type angle bracket, question mark, PHP, and then at the"
+        },
+        {
+            "chunk_id": 28,
+            "start": 118.8,
+            "end": 121.96,
+            "text": "end, question mark and angle bracket."
+        },
+        {
+            "chunk_id": 29,
+            "start": 121.96,
+            "end": 126.96,
+            "text": "Inside this, we can write our PHP program like echo, PHP is great."
+        },
+        {
+            "chunk_id": 30,
+            "start": 126.96,
+            "end": 131.32,
+            "text": "Just like C or C++, we use a semi-colon at the end of the line."
+        },
+        {
+            "chunk_id": 31,
+            "start": 131.32,
+            "end": 135.16,
+            "text": "Now we see PHP is great in our web browser."
+        },
+        {
+            "chunk_id": 32,
+            "start": 135.16,
+            "end": 138.6,
+            "text": "In PHP, we use echo to display output."
+        },
+        {
+            "chunk_id": 33,
+            "start": 138.6,
+            "end": 142.0,
+            "text": "There are some other functions too, but echo is most commonly used."
+        },
+        {
+            "chunk_id": 34,
+            "start": 142.0,
+            "end": 147.28,
+            "text": "Now to write comments in PHP, we can use the same syntax as C or C++, that is using two"
+        },
+        {
+            "chunk_id": 35,
+            "start": 147.28,
+            "end": 148.92,
+            "text": "forward slashes."
+        },
+        {
+            "chunk_id": 36,
+            "start": 148.92,
+            "end": 151.95999999999998,
+            "text": "Or you can also use the hash symbol."
+        },
+        {
+            "chunk_id": 37,
+            "start": 151.95999999999998,
+            "end": 157.6,
+            "text": "For multi-line comments, we can use the same forward slash, star, then at the end, star,"
+        },
+        {
+            "chunk_id": 38,
+            "start": 157.6,
+            "end": 159.0,
+            "text": "forward slash."
+        },
+        {
+            "chunk_id": 39,
+            "start": 159.0,
+            "end": 164.92,
+            "text": "Learning in PHP is the same as in C or C++ language, but declaring variables is not."
+        },
+        {
+            "chunk_id": 40,
+            "start": 164.92,
+            "end": 167.32,
+            "text": "This is a syntax to declare variables."
+        },
+        {
+            "chunk_id": 41,
+            "start": 167.32,
+            "end": 170.0,
+            "text": "Dollar variable name equals value."
+        },
+        {
+            "chunk_id": 42,
+            "start": 170.0,
+            "end": 174.96,
+            "text": "Every variable name must start with a dollar sign like this variable, dollar language,"
+        },
+        {
+            "chunk_id": 43,
+            "start": 174.96,
+            "end": 176.44,
+            "text": "which stores a stream."
+        },
+        {
+            "chunk_id": 44,
+            "start": 176.44,
+            "end": 180.08,
+            "text": "We consider value of it in our web browser using echo."
+        },
+        {
+            "chunk_id": 45,
+            "start": 180.08,
+            "end": 185.16,
+            "text": "PHP is weird, and that is because these variables are case sensitive, like these two are"
+        },
+        {
+            "chunk_id": 46,
+            "start": 185.16,
+            "end": 186.92000000000002,
+            "text": "completely different."
+        },
+        {
+            "chunk_id": 47,
+            "start": 186.92,
+            "end": 193.07999999999998,
+            "text": "Because the second variable has the letter L capital, and it makes sense, but except variables,"
+        },
+        {
+            "chunk_id": 48,
+            "start": 193.07999999999998,
+            "end": 198.44,
+            "text": "everything else is case insensitive, which means no matter if I write echo with a capital"
+        },
+        {
+            "chunk_id": 49,
+            "start": 198.44,
+            "end": 204.67999999999998,
+            "text": "H or all capital letters, it will mean the same, and everything will work completely fine."
+        },
+        {
+            "chunk_id": 50,
+            "start": 204.67999999999998,
+            "end": 210.2,
+            "text": "So except variables, everything else is case insensitive, which include function names,"
+        },
+        {
+            "chunk_id": 51,
+            "start": 210.2,
+            "end": 213.04,
+            "text": "class names and even PHP keywords."
+        },
+        {
+            "chunk_id": 52,
+            "start": 213.04,
+            "end": 218.72,
+            "text": "Speaking of keywords, PHP has more than 80 keywords, and there are 8 primary data types,"
+        },
+        {
+            "chunk_id": 53,
+            "start": 218.72,
+            "end": 224.79999999999998,
+            "text": "which include integer, which stores whole numbers, then float, which stores decimal numbers."
+        },
+        {
+            "chunk_id": 54,
+            "start": 224.79999999999998,
+            "end": 228.79999999999998,
+            "text": "After that, we have strings, which are used to store a sequence of character."
+        },
+        {
+            "chunk_id": 55,
+            "start": 228.79999999999998,
+            "end": 232.12,
+            "text": "You can store a string in either double or single quotes."
+        },
+        {
+            "chunk_id": 56,
+            "start": 232.12,
+            "end": 235.04,
+            "text": "Then we have a boolean, which represents true or false."
+        },
+        {
+            "chunk_id": 57,
+            "start": 235.04,
+            "end": 239.48,
+            "text": "We see one as an output, because true is represented by one."
+        },
+        {
+            "chunk_id": 58,
+            "start": 239.48,
+            "end": 242.68,
+            "text": "Then we have arrays, which stores a group of values."
+        },
+        {
+            "chunk_id": 59,
+            "start": 242.68,
+            "end": 247.84,
+            "text": "And like in C, where we have an array of the same data type, in PHP, a array can store"
+        },
+        {
+            "chunk_id": 60,
+            "start": 247.84,
+            "end": 249.92000000000002,
+            "text": "values of different data types."
+        },
+        {
+            "chunk_id": 61,
+            "start": 249.92000000000002,
+            "end": 252.64000000000001,
+            "text": "Like this array is valid in PHP."
+        },
+        {
+            "chunk_id": 62,
+            "start": 252.64000000000001,
+            "end": 257.56,
+            "text": "We can use the array construct to create an array with values separated by commas."
+        },
+        {
+            "chunk_id": 63,
+            "start": 257.56,
+            "end": 261.88,
+            "text": "To print elements of an array, we can use printer function in PHP."
+        },
+        {
+            "chunk_id": 64,
+            "start": 261.88,
+            "end": 266.2,
+            "text": "There are two types of arrays in PHP, indexed array and associative array."
+        },
+        {
+            "chunk_id": 65,
+            "start": 266.2,
+            "end": 267.48,
+            "text": "This is an indexed array."
+        },
+        {
+            "chunk_id": 66,
+            "start": 267.48,
+            "end": 270.96000000000004,
+            "text": "In this, every value has an index starting from 0."
+        },
+        {
+            "chunk_id": 67,
+            "start": 270.96,
+            "end": 275.59999999999997,
+            "text": "To access the first element, we type the array name and in square brackets, the index"
+        },
+        {
+            "chunk_id": 68,
+            "start": 275.59999999999997,
+            "end": 276.88,
+            "text": "of that element."
+        },
+        {
+            "chunk_id": 69,
+            "start": 276.88,
+            "end": 280.08,
+            "text": "For the first element, it will be 0."
+        },
+        {
+            "chunk_id": 70,
+            "start": 280.08,
+            "end": 283.12,
+            "text": "In an associative array, we have key value pairs."
+        },
+        {
+            "chunk_id": 71,
+            "start": 283.12,
+            "end": 287.15999999999997,
+            "text": "First, we write the key, then this arrow and then the value."
+        },
+        {
+            "chunk_id": 72,
+            "start": 287.15999999999997,
+            "end": 290.24,
+            "text": "This key value pairs are separated by commas."
+        },
+        {
+            "chunk_id": 73,
+            "start": 290.24,
+            "end": 296.03999999999996,
+            "text": "To get an individual value, we use keys instead of index numbers in associative arrays."
+        },
+        {
+            "chunk_id": 74,
+            "start": 296.03999999999996,
+            "end": 299.08,
+            "text": "These keys can be anything from strings to negative numbers."
+        },
+        {
+            "chunk_id": 75,
+            "start": 299.08,
+            "end": 303.8,
+            "text": "And even the null value and the funny thing is that we can use null as a key to access"
+        },
+        {
+            "chunk_id": 76,
+            "start": 303.8,
+            "end": 304.8,
+            "text": "that value."
+        },
+        {
+            "chunk_id": 77,
+            "start": 304.8,
+            "end": 306.52,
+            "text": "Yup, PHP is weird."
+        },
+        {
+            "chunk_id": 78,
+            "start": 306.52,
+            "end": 310.15999999999997,
+            "text": "Anyway, moving on to the next data type, that is objects."
+        },
+        {
+            "chunk_id": 79,
+            "start": 310.15999999999997,
+            "end": 314.8,
+            "text": "You'd be surprised to know that PHP also supports object oriented programming."
+        },
+        {
+            "chunk_id": 80,
+            "start": 314.8,
+            "end": 319.28,
+            "text": "We can define a class using the class keyword and then create an object of that class using"
+        },
+        {
+            "chunk_id": 81,
+            "start": 319.28,
+            "end": 321.79999999999995,
+            "text": "the new keyword and then the class name."
+        },
+        {
+            "chunk_id": 82,
+            "start": 321.79999999999995,
+            "end": 327.08,
+            "text": "To access the element of the class, we can use this arrow symbol and then the element name."
+        },
+        {
+            "chunk_id": 83,
+            "start": 327.08,
+            "end": 331.91999999999996,
+            "text": "Other objects, we have resource, which is a special data type in PHP that refers to an"
+        },
+        {
+            "chunk_id": 84,
+            "start": 331.91999999999996,
+            "end": 335.59999999999997,
+            "text": "external resource like a file, image, etc."
+        },
+        {
+            "chunk_id": 85,
+            "start": 335.59999999999997,
+            "end": 340.84,
+            "text": "For example, here I am opening the hideouttxt file using the f open function and saving"
+        },
+        {
+            "chunk_id": 86,
+            "start": 340.84,
+            "end": 342.68,
+            "text": "it in the file handle variable."
+        },
+        {
+            "chunk_id": 87,
+            "start": 342.68,
+            "end": 346.84,
+            "text": "Now, the data type of this file handle variable is a resource."
+        },
+        {
+            "chunk_id": 88,
+            "start": 346.84,
+            "end": 352.03999999999996,
+            "text": "We can check if a variable is a resource or not using the is resource function."
+        },
+        {
+            "chunk_id": 89,
+            "start": 352.03999999999996,
+            "end": 356.47999999999996,
+            "text": "So here, if it is a resource, it will be true and our if condition will run."
+        },
+        {
+            "chunk_id": 90,
+            "start": 356.52000000000004,
+            "end": 358.72,
+            "text": "Yup, it is a resource."
+        },
+        {
+            "chunk_id": 91,
+            "start": 358.72,
+            "end": 362.04,
+            "text": "The next and last data type in PHP is null."
+        },
+        {
+            "chunk_id": 92,
+            "start": 362.04,
+            "end": 367.20000000000005,
+            "text": "If you assign a null value to a variable, then the data type of that variable is null."
+        },
+        {
+            "chunk_id": 93,
+            "start": 367.20000000000005,
+            "end": 371.56,
+            "text": "Same as the is resource function, we can use is null function to check if the variable"
+        },
+        {
+            "chunk_id": 94,
+            "start": 371.56,
+            "end": 373.96000000000004,
+            "text": "is of the null data type or not."
+        },
+        {
+            "chunk_id": 95,
+            "start": 373.96000000000004,
+            "end": 377.8,
+            "text": "And same as these two, there are functions to check for other data types."
+        },
+        {
+            "chunk_id": 96,
+            "start": 377.8,
+            "end": 382.44,
+            "text": "Like is init function checks if the given variable is of the integer data type."
+        },
+        {
+            "chunk_id": 97,
+            "start": 382.44,
+            "end": 389.44,
+            "text": "This float for the float data type is string for string, is bull for bull in, is array for"
+        },
+        {
+            "chunk_id": 98,
+            "start": 389.44,
+            "end": 393.28,
+            "text": "an array and is object to check for an object."
+        },
+        {
+            "chunk_id": 99,
+            "start": 393.28,
+            "end": 398.84,
+            "text": "Now let's see some commonly used control statements starting with the if statement."
+        },
+        {
+            "chunk_id": 100,
+            "start": 398.84,
+            "end": 400.8,
+            "text": "The syntax is similar to C language."
+        },
+        {
+            "chunk_id": 101,
+            "start": 400.8,
+            "end": 405.52,
+            "text": "First we write if, then the condition and in curly braces, the code to run if the condition"
+        },
+        {
+            "chunk_id": 102,
+            "start": 405.52,
+            "end": 406.52,
+            "text": "is true."
+        },
+        {
+            "chunk_id": 103,
+            "start": 406.52,
+            "end": 410.88,
+            "text": "We can also add else which will run when the condition is false."
+        },
+        {
+            "chunk_id": 104,
+            "start": 410.88,
+            "end": 415.84,
+            "text": "This makes jimini human and now the code in this else statement has been executed."
+        },
+        {
+            "chunk_id": 105,
+            "start": 415.84,
+            "end": 420.6,
+            "text": "Next we have the switch statement which is used to compare the value of a variable with"
+        },
+        {
+            "chunk_id": 106,
+            "start": 420.6,
+            "end": 422.2,
+            "text": "multiple values."
+        },
+        {
+            "chunk_id": 107,
+            "start": 422.2,
+            "end": 426.64,
+            "text": "First we write switch, then the variable name whose value we will be comparing and then"
+        },
+        {
+            "chunk_id": 108,
+            "start": 426.64,
+            "end": 428.52,
+            "text": "different values to compare."
+        },
+        {
+            "chunk_id": 109,
+            "start": 428.52,
+            "end": 433.71999999999997,
+            "text": "Like if the value of number is 1, this code will execute and then at last a break statement"
+        },
+        {
+            "chunk_id": 110,
+            "start": 433.71999999999997,
+            "end": 435.96,
+            "text": "to break out of the switch statement."
+        },
+        {
+            "chunk_id": 111,
+            "start": 435.96,
+            "end": 440.64,
+            "text": "We can add multiple cases and also a default case which will be executed when no other"
+        },
+        {
+            "chunk_id": 112,
+            "start": 440.64,
+            "end": 441.64,
+            "text": "cases match."
+        },
+        {
+            "chunk_id": 113,
+            "start": 441.64,
+            "end": 447.71999999999997,
+            "text": "Here the value is 1, so the code in case 1 will be executed which is to print 1."
+        },
+        {
+            "chunk_id": 114,
+            "start": 447.71999999999997,
+            "end": 452.96,
+            "text": "If I change the value to 2, the code in case 2 will be executed and if I change it to"
+        },
+        {
+            "chunk_id": 115,
+            "start": 452.96,
+            "end": 457.59999999999997,
+            "text": "something else rather than 1 or 2, then it won't match with either of this and the default"
+        },
+        {
+            "chunk_id": 116,
+            "start": 457.59999999999997,
+            "end": 459.76,
+            "text": "case will be executed."
+        },
+        {
+            "chunk_id": 117,
+            "start": 459.76,
+            "end": 465.28,
+            "text": "Then we have the while loop which runs the given code as long as the condition is true."
+        },
+        {
+            "chunk_id": 118,
+            "start": 465.28,
+            "end": 469.71999999999997,
+            "text": "Writing of while loop is so simple, just write while then the condition and then the code"
+        },
+        {
+            "chunk_id": 119,
+            "start": 469.8,
+            "end": 471.24,
+            "text": "to run in curly braces."
+        },
+        {
+            "chunk_id": 120,
+            "start": 471.24,
+            "end": 477.40000000000003,
+            "text": "We see 1 to 10 printed because after the value of the number goes above 10, this less than"
+        },
+        {
+            "chunk_id": 121,
+            "start": 477.40000000000003,
+            "end": 481.52000000000004,
+            "text": "or equal to condition becomes false and the while loop ends."
+        },
+        {
+            "chunk_id": 122,
+            "start": 481.52000000000004,
+            "end": 485.88000000000005,
+            "text": "After this we have the brother of the while loop which is the do while loop."
+        },
+        {
+            "chunk_id": 123,
+            "start": 485.88000000000005,
+            "end": 488.24,
+            "text": "It works almost the same as the while loop."
+        },
+        {
+            "chunk_id": 124,
+            "start": 488.24,
+            "end": 492.48,
+            "text": "The only difference here is that it runs the given code and checks the condition."
+        },
+        {
+            "chunk_id": 125,
+            "start": 492.48,
+            "end": 495.16,
+            "text": "If the condition is not true, it won't run again."
+        },
+        {
+            "chunk_id": 126,
+            "start": 495.16,
+            "end": 500.20000000000005,
+            "text": "Like here if I do 11, then also you can see that 11 is displayed in our browser."
+        },
+        {
+            "chunk_id": 127,
+            "start": 500.20000000000005,
+            "end": 505.20000000000005,
+            "text": "That is because this part of the code executed which displayed 11 and then the condition was"
+        },
+        {
+            "chunk_id": 128,
+            "start": 505.20000000000005,
+            "end": 506.20000000000005,
+            "text": "checked."
+        },
+        {
+            "chunk_id": 129,
+            "start": 506.20000000000005,
+            "end": 508.92,
+            "text": "It was false, so this do while loop ended."
+        },
+        {
+            "chunk_id": 130,
+            "start": 508.92,
+            "end": 511.16,
+            "text": "Next we have the for loop."
+        },
+        {
+            "chunk_id": 131,
+            "start": 511.16,
+            "end": 515.28,
+            "text": "We use a for loop when we know how many times we want to run a code."
+        },
+        {
+            "chunk_id": 132,
+            "start": 515.28,
+            "end": 520.44,
+            "text": "For example, if I want to print hello 4 times, I can use a for loop like this."
+        },
+        {
+            "chunk_id": 133,
+            "start": 520.44,
+            "end": 525.72,
+            "text": "First we write for then inside these brackets, declare a variable that will keep the count"
+        },
+        {
+            "chunk_id": 134,
+            "start": 525.72,
+            "end": 529.1600000000001,
+            "text": "of how many times our for loop is executed."
+        },
+        {
+            "chunk_id": 135,
+            "start": 529.1600000000001,
+            "end": 531.08,
+            "text": "Then we will have a condition."
+        },
+        {
+            "chunk_id": 136,
+            "start": 531.08,
+            "end": 536.8000000000001,
+            "text": "We want to print 4 times, so I will do I less than or equal to 4 which means this for loop"
+        },
+        {
+            "chunk_id": 137,
+            "start": 536.8000000000001,
+            "end": 540.6400000000001,
+            "text": "will run until I is less than or equal to 4."
+        },
+        {
+            "chunk_id": 138,
+            "start": 540.6400000000001,
+            "end": 545.8800000000001,
+            "text": "After this after every loop, I will increase the value of I by 1 using this I plus plus"
+        },
+        {
+            "chunk_id": 139,
+            "start": 545.88,
+            "end": 550.96,
+            "text": "this statement and inside curly braces, the code that I want to run and we see hello"
+        },
+        {
+            "chunk_id": 140,
+            "start": 550.96,
+            "end": 553.0,
+            "text": "printed 4 times."
+        },
+        {
+            "chunk_id": 141,
+            "start": 553.0,
+            "end": 558.32,
+            "text": "Then we have the brother of the for loop which is the for each loop which is used to easily"
+        },
+        {
+            "chunk_id": 142,
+            "start": 558.32,
+            "end": 560.0,
+            "text": "loop over arrays."
+        },
+        {
+            "chunk_id": 143,
+            "start": 560.0,
+            "end": 564.52,
+            "text": "This is my array and if I want to print all the values of this array, I can use a for each"
+        },
+        {
+            "chunk_id": 144,
+            "start": 564.52,
+            "end": 565.52,
+            "text": "loop."
+        },
+        {
+            "chunk_id": 145,
+            "start": 565.52,
+            "end": 571.36,
+            "text": "Then the array name as any name you want to give for example value and in the body a"
+        },
+        {
+            "chunk_id": 146,
+            "start": 571.36,
+            "end": 572.36,
+            "text": "co-value."
+        },
+        {
+            "chunk_id": 147,
+            "start": 572.36,
+            "end": 574.88,
+            "text": "This will print all the values of the array."
+        },
+        {
+            "chunk_id": 148,
+            "start": 574.88,
+            "end": 578.76,
+            "text": "Here every value of the array is treated as the value variable."
+        },
+        {
+            "chunk_id": 149,
+            "start": 578.76,
+            "end": 583.8,
+            "text": "If I change this to any other random name like exo exo, then every value of that array"
+        },
+        {
+            "chunk_id": 150,
+            "start": 583.8,
+            "end": 588.36,
+            "text": "will be treated as exo exo variable and our output will be same."
+        },
+        {
+            "chunk_id": 151,
+            "start": 588.36,
+            "end": 589.36,
+            "text": "What's remaining?"
+        },
+        {
+            "chunk_id": 152,
+            "start": 589.36,
+            "end": 591.4399999999999,
+            "text": "Hmm, oh yeah, functions."
+        },
+        {
+            "chunk_id": 153,
+            "start": 591.4399999999999,
+            "end": 594.32,
+            "text": "To define a function, we use the function keyword."
+        },
+        {
+            "chunk_id": 154,
+            "start": 594.32,
+            "end": 598.88,
+            "text": "Then the function name and in brackets, if it takes any parameters, you can limit empty"
+        },
+        {
+            "chunk_id": 155,
+            "start": 598.88,
+            "end": 601.36,
+            "text": "two and then the code in curly braces."
+        },
+        {
+            "chunk_id": 156,
+            "start": 601.36,
+            "end": 606.88,
+            "text": "You call the function simply write the function name and parentheses and we see by, we can also"
+        },
+        {
+            "chunk_id": 157,
+            "start": 606.88,
+            "end": 612.08,
+            "text": "pass the value to this function like a name and then we will display by and the given name."
+        },
+        {
+            "chunk_id": 158,
+            "start": 612.08,
+            "end": 616.76,
+            "text": "So now when calling the function, we need to pass the value of the name to like this."
+        },
+        {
+            "chunk_id": 159,
+            "start": 616.76,
+            "end": 619.96,
+            "text": "We can directly pass the value and it will work perfectly fine."
+        },
+        {
+            "chunk_id": 160,
+            "start": 619.96,
+            "end": 622.4,
+            "text": "So that's it for PHP in 10 minutes."
+        }
+    ]
+}

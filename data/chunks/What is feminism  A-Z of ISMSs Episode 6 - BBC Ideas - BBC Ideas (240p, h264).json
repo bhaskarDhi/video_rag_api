@@ -1,0 +1,273 @@
+{
+    "text": " The word feminism was coined in the 19th century by French philosopher and socialist Charles Fourier. But well feminists all seek equality between the sexes across political, social and cultural spheres, there is no one type of feminism. The author Rebecca West wrote in 1913, I myself have never been able to find out precisely what feminism is. I only know that people call me a feminist whenever I express sentiments that differentiate me from a doormat. The first wave of feminists fought for women to be able to vote and own property. Until these gains were made largely in the late 19th and early 20th centuries, women often needed male guardians to transact business on their behalf, which was particularly gauving if your guardian was an idiot. In 1949, the brilliant French philosopher Simone de Beauvoir published the second sex. She argued that one is not born, but rather becomes a woman. This was good news for those who felt constrained by the expectation that women should be quiet and nice. Both was critics and feminism's critics have often said that anger is not very ladylike. This is no bad thing, who wouldn't rather be a woman than a lady. Feminism has gradually shifted for women around the world to advocate many different kinds of change like equal pay and reproductive freedom. Most recently, social media has become a crucial tool for raising awareness and encouraging debate. Feminist campaigns to combat female genital mutilation, to acknowledge the contributions made by women in the past, and to speak out against sexual abuse in all its forms have filtered into mainstream cultural discourse. At the end of 2017, Time magazine named women who had broken their silence on sexual assault as its person of the year. There is still a long way to go, before men and women have full equality all over the world, and resistance to this idea has not disappeared. Perhaps feminism boils down to the words of Dorothy Parker, who once said, My idea is that all of us, men as well as women, whoever we are, should be considered as human beings.",
+    "chunks": [
+        {
+            "chunk_id": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " The word feminism was coined in the 19th century by French philosopher and socialist Charles Fourier.",
+            "clean_text": "feminism was coined in the 19th century by french philosopher and socialist charles fourier",
+            "summary": "Feminism was coined in the 19th century by French philosopher Charles Fourier.",
+            "keywords": [
+                "feminism",
+                "Charles Fourier"
+            ]
+        },
+        {
+            "chunk_id": 1,
+            "start": 6.0,
+            "end": 14.0,
+            "text": " But well feminists all seek equality between the sexes across political, social and cultural spheres, there is no one type of feminism.",
+            "clean_text": "feminists seek equality between the sexes",
+            "summary": "Feminists seek equality between the sexes.",
+            "keywords": [
+                "equality",
+                "sexes",
+                "feminists"
+            ]
+        },
+        {
+            "chunk_id": 2,
+            "start": 14.0,
+            "end": 17.0,
+            "text": " The author Rebecca West wrote in 1913,",
+            "clean_text": "The author Rebecca West wrote in 1913",
+            "summary": "Rebecca West was a notable author who wrote in 1913.",
+            "keywords": [
+                "Rebecca",
+                "West",
+                "author",
+                "1913"
+            ]
+        },
+        {
+            "chunk_id": 3,
+            "start": 17.0,
+            "end": 21.0,
+            "text": " I myself have never been able to find out precisely what feminism is.",
+            "clean_text": "I myself have never been able to find out precisely what feminism is.",
+            "summary": "The speaker struggles to define feminism.",
+            "keywords": []
+        },
+        {
+            "chunk_id": 4,
+            "start": 21.0,
+            "end": 27.0,
+            "text": " I only know that people call me a feminist whenever I express sentiments that differentiate me from a doormat.",
+            "clean_text": "I am a feminist, but I don't want to be called one when I have different opinions.",
+            "summary": "Expressing dissenting views does not make someone a feminist.",
+            "keywords": [
+                "feminist",
+                "differentiate",
+                "doormat"
+            ]
+        },
+        {
+            "chunk_id": 5,
+            "start": 27.0,
+            "end": 31.0,
+            "text": " The first wave of feminists fought for women to be able to vote and own property.",
+            "clean_text": "The first wave of feminists fought for women to be able to vote and own property",
+            "summary": "Feminists fought for women's right to vote and own property",
+            "keywords": []
+        },
+        {
+            "chunk_id": 6,
+            "start": 31.0,
+            "end": 39.0,
+            "text": " Until these gains were made largely in the late 19th and early 20th centuries, women often needed male guardians to transact business on their behalf,",
+            "clean_text": "women often needed male guardians to transact business on their behalf",
+            "summary": "Women required male guardians for business transactions.",
+            "keywords": [
+                "women",
+                "male guardians",
+                "business transactions"
+            ]
+        },
+        {
+            "chunk_id": 7,
+            "start": 39.0,
+            "end": 43.0,
+            "text": " which was particularly gauving if your guardian was an idiot.",
+            "clean_text": "which was particularly grieving if your guardian was an idiot.",
+            "summary": "The speaker's emotional state is heavily influenced by their guardian's incompetence.",
+            "keywords": [
+                "grieving",
+                "guardian",
+                "incompetence"
+            ]
+        },
+        {
+            "chunk_id": 8,
+            "start": 45.0,
+            "end": 49.0,
+            "text": " In 1949, the brilliant French philosopher Simone de Beauvoir published the second sex.",
+            "clean_text": "the second sex",
+            "summary": "Simone de Beauvoir wrote a book on gender inequality in 1949.",
+            "keywords": [
+                "Simone de Beauvoir",
+                "gender",
+                "inequality",
+                "book"
+            ]
+        },
+        {
+            "chunk_id": 9,
+            "start": 49.0,
+            "end": 54.0,
+            "text": " She argued that one is not born, but rather becomes a woman.",
+            "clean_text": "one is not born but rather becomes a woman",
+            "summary": "A person becomes a woman over time.",
+            "keywords": [
+                "woman",
+                "time",
+                "becomes"
+            ]
+        },
+        {
+            "chunk_id": 10,
+            "start": 54.0,
+            "end": 59.0,
+            "text": " This was good news for those who felt constrained by the expectation that women should be quiet and nice.",
+            "clean_text": "This was good news for those who felt constrained by the expectation that women should be quiet and nice.",
+            "summary": "Good news for those who feel they are constrained by societal expectations",
+            "keywords": []
+        },
+        {
+            "chunk_id": 11,
+            "start": 59.0,
+            "end": 65.0,
+            "text": " Both was critics and feminism's critics have often said that anger is not very ladylike.",
+            "clean_text": "Both critics of women and feminist critics have often said that anger is not very ladylike.",
+            "summary": "Anger is not considered ladylike according to some critics",
+            "keywords": [
+                "anger",
+                "ladylike",
+                "critics",
+                "feminism"
+            ]
+        },
+        {
+            "chunk_id": 12,
+            "start": 65.0,
+            "end": 68.0,
+            "text": " This is no bad thing, who wouldn't rather be a woman than a lady.",
+            "clean_text": "being a woman is better than being a lady",
+            "summary": "Being a woman is preferable to being a lady",
+            "keywords": [
+                "gender",
+                "preference",
+                "woman",
+                "lady"
+            ]
+        },
+        {
+            "chunk_id": 13,
+            "start": 68.0,
+            "end": 75.0,
+            "text": " Feminism has gradually shifted for women around the world to advocate many different kinds of change like equal pay and reproductive freedom.",
+            "clean_text": "Feminism has gradually shifted for women around the world to advocate many different kinds of change like equal pay and reproductive freedom.",
+            "summary": "Women's rights have evolved to include various changes such as equal pay and reproductive freedom",
+            "keywords": [
+                "feminism",
+                "women's rights",
+                "equal pay",
+                "reproductive freedom"
+            ]
+        },
+        {
+            "chunk_id": 14,
+            "start": 75.0,
+            "end": 81.0,
+            "text": " Most recently, social media has become a crucial tool for raising awareness and encouraging debate.",
+            "clean_text": "social media has become a crucial tool for raising awareness and encouraging debate",
+            "summary": "Social media is a key tool for raising awareness and encouraging debate.",
+            "keywords": [
+                "social media",
+                "awareness",
+                "debate"
+            ]
+        },
+        {
+            "chunk_id": 15,
+            "start": 81.0,
+            "end": 87.0,
+            "text": " Feminist campaigns to combat female genital mutilation, to acknowledge the contributions made by women in the past,",
+            "clean_text": "Feminist campaigns to combat female genital mutilation to acknowledge the contributions made by women in the past",
+            "summary": "The movement aims to combat female genital mutilation and recognize women's past contributions",
+            "keywords": [
+                "female",
+                "genital",
+                "mutilation",
+                "feminist",
+                "campaigns"
+            ]
+        },
+        {
+            "chunk_id": 16,
+            "start": 87.0,
+            "end": 93.0,
+            "text": " and to speak out against sexual abuse in all its forms have filtered into mainstream cultural discourse.",
+            "clean_text": "and to speak out against sexual abuse in all its forms have filtered into mainstream cultural discourse",
+            "summary": "Sexual abuse has been discussed more openly in popular culture.",
+            "keywords": [
+                "sexual",
+                "abuse",
+                "mainstream",
+                "cultural",
+                "discourse"
+            ]
+        },
+        {
+            "chunk_id": 17,
+            "start": 93.0,
+            "end": 100.0,
+            "text": " At the end of 2017, Time magazine named women who had broken their silence on sexual assault as its person of the year.",
+            "clean_text": "Time magazine named women who broke their silence on sexual assault person of the year",
+            "summary": "Women breaking their silence on sexual assault were named person of the year by Time magazine",
+            "keywords": [
+                "women",
+                "sexual assault",
+                "person of the year"
+            ]
+        },
+        {
+            "chunk_id": 18,
+            "start": 100.0,
+            "end": 108.0,
+            "text": " There is still a long way to go, before men and women have full equality all over the world, and resistance to this idea has not disappeared.",
+            "clean_text": "There is still a long way to go, before men and women have full equality all over the world, and resistance to this idea has not disappeared.",
+            "summary": "Progress toward gender equality has yet to be fully achieved.",
+            "keywords": [
+                "equality",
+                "gender",
+                "progress",
+                "world",
+                "men",
+                "women"
+            ]
+        },
+        {
+            "chunk_id": 19,
+            "start": 108.0,
+            "end": 112.0,
+            "text": " Perhaps feminism boils down to the words of Dorothy Parker, who once said,",
+            "clean_text": "feminism",
+            "summary": "Feminism is a social movement that advocates for women's rights and equality.",
+            "keywords": [
+                "women",
+                "rights",
+                "equality"
+            ]
+        },
+        {
+            "chunk_id": 20,
+            "start": 112.0,
+            "end": 118.0,
+            "text": " My idea is that all of us, men as well as women, whoever we are, should be considered as human beings.",
+            "clean_text": "all of us men as well as women whoever we are should be considered as human beings",
+            "summary": "We should consider all people as human beings regardless of gender",
+            "keywords": []
+        }
+    ]
+}
